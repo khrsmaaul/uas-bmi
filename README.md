@@ -45,9 +45,8 @@ bmi-flask/
 ├── app.py              logika BMI dan route Flask
 ├── requirements.txt    daftar dependensi
 ├── templates/
-│   └── index.html      tampilan halaman
-└── public/
-    └── style.css       gaya tampilan
+    └── index.html      tampilan halaman
+
 ```
 
 Folder file statis bernama `public` (bukan `static`) karena Vercel hanya menyajikan file statis dari folder tersebut.
