@@ -2,7 +2,7 @@
 
 Aplikasi web sederhana untuk menghitung Body Mass Index (BMI) dari berat dan tinggi badan, lalu menampilkan kategori kesehatan dan sarannya. Dibuat dengan Python (Flask) sebagai tugas UAS.
 
-Demo: [ISI-LINK-VERCEL-DI-SINI](https://ISI-LINK-VERCEL-DI-SINI)
+Demo: https://uas-bmi.vercel.app/
 
 ## Latar belakang
 
